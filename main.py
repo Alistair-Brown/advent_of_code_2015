@@ -1,14 +1,17 @@
 from Day01.Day01 import day_one
 from Day02.Day02 import day_two
+from Day03.Day03 import day_three
 
 PUZZLE_SOLVERS = [
     day_one,
-    day_two
+    day_two,
+    day_three
 ]
 
 PUZZLE_INPUTS: list[str] = [
     "input_1.txt",
     "input_2.txt",
+    "input_3.txt"
 ]
 
 def solve_day(day_num: int) -> None:
@@ -29,8 +32,10 @@ def solve_day(day_num: int) -> None:
 
 
 if __name__ == '__main__':
-    solve_day(1)
-    solve_day(2)
+
+    for x in range(1, len(PUZZLE_SOLVERS) + 1):
+        solve_day(x)
+
 
 
 

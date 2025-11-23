@@ -9,7 +9,7 @@ def day_two(input_lines: list[str]):
         two += result[1]
 
     print("Day 02: {one}, {two}".format(one = one, two = two))
-    
+
 
 def wrapping_size(width: int, height: int, depth: int) -> (int, int):
     paper: int = 0
